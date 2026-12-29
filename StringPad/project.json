@@ -1,0 +1,11 @@
+{
+  "name": "String Pad",
+  "history": 262144,
+  "stereoIndependent": false,
+  "maxPeak": 2,
+  "maxDsp": 25,
+  "impulse": {
+    "0": 0.25,
+    "1": 0
+  }
+}

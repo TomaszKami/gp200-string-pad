@@ -1,0 +1,13 @@
+[
+ {"index": 0, "name": "Mode", "min": 0, "max": 1, "step": 1, "default": 0},
+ {"index": 1, "name": "Fade In", "min": 0, "max": 100, "step": 1, "default": 35},
+ {"index": 2, "name": "Fade Out", "min": 0, "max": 100, "step": 1, "default": 40},
+ {"index": 3, "name": "Tone", "min": 0, "max": 100, "step": 1, "default": 50},
+ {"index": 4, "name": "Ensemble", "min": 0, "max": 100, "step": 1, "default": 70},
+ {"index": 5, "name": "Octave", "min": -1, "max": 1, "step": 1, "default": 0},
+ {"index": 6, "name": "Reverb", "min": 0, "max": 100, "step": 1, "default": 40},
+ {"index": 7, "name": "Mix", "min": 0, "max": 100, "step": 1, "default": 50},
+ {"index": 8, "name": "Freeze", "min": 0, "max": 1, "step": 1, "default": 0},
+ {"index": 9, "name": "FS Freeze", "min": 0, "max": 1, "step": 1, "default": 0},
+ {"index": 10, "name": "Sens", "min": 0, "max": 100, "step": 1, "default": 50}
+]

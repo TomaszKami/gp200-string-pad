@@ -1,0 +1,487 @@
+{
+  "info": {
+    "size": 5312,
+    "state": 9076,
+    "code": 4272,
+    "history": 262144,
+    "stored": 4724
+  },
+  "destinations": [
+    {
+      "key": 6,
+      "family": "PRE",
+      "effect": "AC Refiner",
+      "capacity": 8176,
+      "familyId": 0,
+      "ordinal": 15,
+      "twoCopies": false
+    },
+    {
+      "key": 9,
+      "family": "PRE",
+      "effect": "Harmony 1",
+      "capacity": 16368,
+      "familyId": 0,
+      "ordinal": 24,
+      "twoCopies": true
+    },
+    {
+      "key": 10,
+      "family": "PRE",
+      "effect": "Harmony 2",
+      "capacity": 12272,
+      "familyId": 0,
+      "ordinal": 25,
+      "twoCopies": false
+    },
+    {
+      "key": 11,
+      "family": "PRE",
+      "effect": "Freeze",
+      "capacity": 32752,
+      "familyId": 0,
+      "ordinal": 30,
+      "twoCopies": true
+    },
+    {
+      "key": 20,
+      "family": "DIST",
+      "effect": "Master OD",
+      "capacity": 8176,
+      "familyId": 2,
+      "ordinal": 11,
+      "twoCopies": false
+    },
+    {
+      "key": 21,
+      "family": "DIST",
+      "effect": "Precise OD",
+      "capacity": 8176,
+      "familyId": 2,
+      "ordinal": 14,
+      "twoCopies": false
+    },
+    {
+      "key": 23,
+      "family": "DIST",
+      "effect": "Lazaro",
+      "capacity": 8176,
+      "familyId": 2,
+      "ordinal": 16,
+      "twoCopies": false
+    },
+    {
+      "key": 26,
+      "family": "DIST",
+      "effect": "Master Dist",
+      "capacity": 8176,
+      "familyId": 2,
+      "ordinal": 23,
+      "twoCopies": false
+    },
+    {
+      "key": 30,
+      "family": "DIST",
+      "effect": "Bass OD",
+      "capacity": 8176,
+      "familyId": 2,
+      "ordinal": 28,
+      "twoCopies": false
+    },
+    {
+      "key": 31,
+      "family": "DIST",
+      "effect": "Black Bass",
+      "capacity": 8176,
+      "familyId": 2,
+      "ordinal": 29,
+      "twoCopies": false
+    },
+    {
+      "key": 32,
+      "family": "DIST",
+      "effect": "Bass Hammer",
+      "capacity": 8176,
+      "familyId": 2,
+      "ordinal": 30,
+      "twoCopies": false
+    },
+    {
+      "key": 36,
+      "family": "AMP",
+      "effect": "Bellman 59N",
+      "capacity": 8176,
+      "familyId": 3,
+      "ordinal": 1,
+      "twoCopies": false
+    },
+    {
+      "key": 41,
+      "family": "AMP",
+      "effect": "Silver Twin",
+      "capacity": 8176,
+      "familyId": 3,
+      "ordinal": 6,
+      "twoCopies": false
+    },
+    {
+      "key": 44,
+      "family": "AMP",
+      "effect": "Foxy 30N",
+      "capacity": 8176,
+      "familyId": 3,
+      "ordinal": 10,
+      "twoCopies": false
+    },
+    {
+      "key": 46,
+      "family": "AMP",
+      "effect": "Match CL",
+      "capacity": 8176,
+      "familyId": 3,
+      "ordinal": 13,
+      "twoCopies": false
+    },
+    {
+      "key": 47,
+      "family": "AMP",
+      "effect": "Match OD",
+      "capacity": 8176,
+      "familyId": 3,
+      "ordinal": 14,
+      "twoCopies": false
+    },
+    {
+      "key": 49,
+      "family": "AMP",
+      "effect": "L-Star OD",
+      "capacity": 8176,
+      "familyId": 3,
+      "ordinal": 16,
+      "twoCopies": false
+    },
+    {
+      "key": 50,
+      "family": "AMP",
+      "effect": "BogSV CL",
+      "capacity": 8176,
+      "familyId": 3,
+      "ordinal": 17,
+      "twoCopies": false
+    },
+    {
+      "key": 52,
+      "family": "AMP",
+      "effect": "Bog BlueV",
+      "capacity": 8176,
+      "familyId": 3,
+      "ordinal": 19,
+      "twoCopies": false
+    },
+    {
+      "key": 53,
+      "family": "AMP",
+      "effect": "Bog BlueM",
+      "capacity": 8176,
+      "familyId": 3,
+      "ordinal": 20,
+      "twoCopies": false
+    },
+    {
+      "key": 55,
+      "family": "AMP",
+      "effect": "Bog RedM",
+      "capacity": 8176,
+      "familyId": 3,
+      "ordinal": 22,
+      "twoCopies": false
+    },
+    {
+      "key": 62,
+      "family": "AMP",
+      "effect": "Bad-KT OD",
+      "capacity": 8176,
+      "familyId": 3,
+      "ordinal": 29,
+      "twoCopies": false
+    },
+    {
+      "key": 63,
+      "family": "AMP",
+      "effect": "Solo100 CL",
+      "capacity": 8176,
+      "familyId": 3,
+      "ordinal": 30,
+      "twoCopies": false
+    },
+    {
+      "key": 65,
+      "family": "AMP",
+      "effect": "Solo100 LD",
+      "capacity": 8176,
+      "familyId": 3,
+      "ordinal": 32,
+      "twoCopies": false
+    },
+    {
+      "key": 67,
+      "family": "AMP",
+      "effect": "UK 45+",
+      "capacity": 8176,
+      "familyId": 3,
+      "ordinal": 34,
+      "twoCopies": false
+    },
+    {
+      "key": 68,
+      "family": "AMP",
+      "effect": "UK 45JP",
+      "capacity": 8176,
+      "familyId": 3,
+      "ordinal": 35,
+      "twoCopies": false
+    },
+    {
+      "key": 69,
+      "family": "AMP",
+      "effect": "UK 50",
+      "capacity": 8176,
+      "familyId": 3,
+      "ordinal": 36,
+      "twoCopies": false
+    },
+    {
+      "key": 75,
+      "family": "AMP",
+      "effect": "Flagman 1",
+      "capacity": 8176,
+      "familyId": 3,
+      "ordinal": 42,
+      "twoCopies": false
+    },
+    {
+      "key": 76,
+      "family": "AMP",
+      "effect": "Flagman 2",
+      "capacity": 8176,
+      "familyId": 3,
+      "ordinal": 43,
+      "twoCopies": false
+    },
+    {
+      "key": 77,
+      "family": "AMP",
+      "effect": "Flagman+ 1",
+      "capacity": 12272,
+      "familyId": 3,
+      "ordinal": 44,
+      "twoCopies": false
+    },
+    {
+      "key": 78,
+      "family": "AMP",
+      "effect": "Flagman+ 2",
+      "capacity": 8176,
+      "familyId": 3,
+      "ordinal": 45,
+      "twoCopies": false
+    },
+    {
+      "key": 80,
+      "family": "AMP",
+      "effect": "Mess2C+ 2",
+      "capacity": 8176,
+      "familyId": 3,
+      "ordinal": 47,
+      "twoCopies": false
+    },
+    {
+      "key": 81,
+      "family": "AMP",
+      "effect": "Mess 2C+ 3",
+      "capacity": 8176,
+      "familyId": 3,
+      "ordinal": 48,
+      "twoCopies": false
+    },
+    {
+      "key": 83,
+      "family": "AMP",
+      "effect": "Mess4 LD 2",
+      "capacity": 8176,
+      "familyId": 3,
+      "ordinal": 50,
+      "twoCopies": false
+    },
+    {
+      "key": 86,
+      "family": "AMP",
+      "effect": "Mess DualM",
+      "capacity": 8176,
+      "familyId": 3,
+      "ordinal": 53,
+      "twoCopies": false
+    },
+    {
+      "key": 89,
+      "family": "AMP",
+      "effect": "EV 51",
+      "capacity": 8176,
+      "familyId": 3,
+      "ordinal": 56,
+      "twoCopies": false
+    },
+    {
+      "key": 92,
+      "family": "AMP",
+      "effect": "Power LD",
+      "capacity": 8176,
+      "familyId": 3,
+      "ordinal": 59,
+      "twoCopies": false
+    },
+    {
+      "key": 94,
+      "family": "AMP",
+      "effect": "Dizz VH S",
+      "capacity": 8176,
+      "familyId": 3,
+      "ordinal": 61,
+      "twoCopies": false
+    },
+    {
+      "key": 95,
+      "family": "AMP",
+      "effect": "Dizz VH+",
+      "capacity": 8176,
+      "familyId": 3,
+      "ordinal": 62,
+      "twoCopies": false
+    },
+    {
+      "key": 105,
+      "family": "MOD",
+      "effect": "Freeze",
+      "capacity": 32752,
+      "familyId": 7,
+      "ordinal": 27,
+      "twoCopies": true
+    },
+    {
+      "key": 115,
+      "family": "RVB",
+      "effect": "Tube Spring",
+      "capacity": 8176,
+      "familyId": 9,
+      "ordinal": 5,
+      "twoCopies": false
+    },
+    {
+      "key": 116,
+      "family": "RVB",
+      "effect": "Amp Spring",
+      "capacity": 8176,
+      "familyId": 9,
+      "ordinal": 6,
+      "twoCopies": false
+    },
+    {
+      "key": 119,
+      "family": "RVB",
+      "effect": "Concert",
+      "capacity": 8176,
+      "familyId": 9,
+      "ordinal": 9,
+      "twoCopies": false
+    },
+    {
+      "key": 124,
+      "family": "RVB",
+      "effect": "Shimmer",
+      "capacity": 8176,
+      "familyId": 9,
+      "ordinal": 14,
+      "twoCopies": false
+    }
+  ],
+  "name": "String Pad",
+  "controls": [
+    [
+      "Mode",
+      0.0,
+      1.0,
+      1.0,
+      0.0
+    ],
+    [
+      "Fade In",
+      0.0,
+      100.0,
+      1.0,
+      35.0
+    ],
+    [
+      "Fade Out",
+      0.0,
+      100.0,
+      1.0,
+      40.0
+    ],
+    [
+      "Tone",
+      0.0,
+      100.0,
+      1.0,
+      50.0
+    ],
+    [
+      "Ensemble",
+      0.0,
+      100.0,
+      1.0,
+      70.0
+    ],
+    [
+      "Octave",
+      -1.0,
+      1.0,
+      1.0,
+      0.0
+    ],
+    [
+      "Reverb",
+      0.0,
+      100.0,
+      1.0,
+      40.0
+    ],
+    [
+      "Mix",
+      0.0,
+      100.0,
+      1.0,
+      50.0
+    ],
+    [
+      "Freeze",
+      0.0,
+      1.0,
+      1.0,
+      0.0
+    ],
+    [
+      "FS Freeze",
+      0.0,
+      1.0,
+      1.0,
+      0.0
+    ],
+    [
+      "Sens",
+      0.0,
+      100.0,
+      1.0,
+      50.0
+    ]
+  ]
+}

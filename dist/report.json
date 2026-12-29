@@ -1,0 +1,206 @@
+{
+  "sdk": "1.0",
+  "release": "1.0",
+  "optimization": "balanced",
+  "compilerFlag": "-Os",
+  "profile": "GP-200 Custom 0.8.4 / FXL1",
+  "fp64Warnings": [],
+  "name": "String Pad",
+  "status": "PASS",
+  "sha256": "e5e2014e48de6d033488dd3dc9760f0e59959b7aaefee65373e941ee818721db",
+  "peakMode": "silence",
+  "peakPct": 16.732814751689215,
+  "extended": true,
+  "bpm": 120,
+  "memory": {
+    "size": 5312,
+    "state": 9076,
+    "code": 4272,
+    "history": 262144,
+    "stored": 4724
+  },
+  "destinations": 44,
+  "audio": {
+    "peak": 0.5765334367752075,
+    "toneHz": null,
+    "rms": 0.13964232940237412,
+    "tests": [
+      "silence",
+      "finite",
+      "guards",
+      "bypass",
+      "reset",
+      "16vs64",
+      "L/R",
+      "min/max",
+      "variable frames",
+      "impulse"
+    ]
+  },
+  "dsp": {
+    "silence": {
+      "audioPeak": 0.0,
+      "warmup": 1024,
+      "blocks": 128,
+      "instructions": 98441.875,
+      "fp": 37891.875,
+      "estimatedCycles": 142592.0734935781,
+      "meanPct": 16.37580844027812,
+      "peakPct": 16.732814751689215,
+      "peakBlock": 7,
+      "extrapolation": false
+    },
+    "tone": {
+      "audioPeak": 0.5765334367752075,
+      "warmup": 1024,
+      "blocks": 128,
+      "instructions": 97936.9296875,
+      "fp": 37527.7734375,
+      "estimatedCycles": 141662.8906299884,
+      "meanPct": 16.269097595787734,
+      "peakPct": 16.6826029421518,
+      "peakBlock": 103,
+      "extrapolation": false
+    },
+    "min": {
+      "audioPeak": 0.279997318983078,
+      "warmup": 1024,
+      "blocks": 128,
+      "instructions": 97917.03125,
+      "fp": 37516.96875,
+      "estimatedCycles": 141630.40297388186,
+      "meanPct": 16.265366591531755,
+      "peakPct": 16.664808378961045,
+      "peakBlock": 111,
+      "extrapolation": false
+    },
+    "max": {
+      "audioPeak": 0.0,
+      "warmup": 1024,
+      "blocks": 128,
+      "instructions": 98403.859375,
+      "fp": 37896.75,
+      "estimatedCycles": 142559.73803662616,
+      "meanPct": 16.372094915143773,
+      "peakPct": 16.71063954450715,
+      "peakBlock": 7,
+      "extrapolation": false
+    },
+    "changes": {
+      "audioPeak": 0.2799950838088989,
+      "warmup": 1024,
+      "blocks": 128,
+      "instructions": 98405.859375,
+      "fp": 37897.75,
+      "estimatedCycles": 142562.90319930267,
+      "meanPct": 16.37245841429492,
+      "peakPct": 16.71063954450715,
+      "peakBlock": 7,
+      "extrapolation": false
+    }
+  },
+  "factor": 1.1651626765257221,
+  "cyclesPerBlock": 870748.2993197279,
+  "physical": false,
+  "settings": {
+    "name": "String Pad",
+    "history": 262144,
+    "stereoIndependent": false,
+    "maxPeak": 2,
+    "maxDsp": 25,
+    "impulse": {
+      "0": 0.25,
+      "1": 0
+    }
+  },
+  "parameters": [
+    {
+      "index": 0,
+      "name": "Mode",
+      "min": 0,
+      "max": 1,
+      "step": 1,
+      "default": 0
+    },
+    {
+      "index": 1,
+      "name": "Fade In",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 35
+    },
+    {
+      "index": 2,
+      "name": "Fade Out",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 40
+    },
+    {
+      "index": 3,
+      "name": "Tone",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 50
+    },
+    {
+      "index": 4,
+      "name": "Ensemble",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 70
+    },
+    {
+      "index": 5,
+      "name": "Octave",
+      "min": -1,
+      "max": 1,
+      "step": 1,
+      "default": 0
+    },
+    {
+      "index": 6,
+      "name": "Reverb",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 40
+    },
+    {
+      "index": 7,
+      "name": "Mix",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 50
+    },
+    {
+      "index": 8,
+      "name": "Freeze",
+      "min": 0,
+      "max": 1,
+      "step": 1,
+      "default": 0
+    },
+    {
+      "index": 9,
+      "name": "FS Freeze",
+      "min": 0,
+      "max": 1,
+      "step": 1,
+      "default": 0
+    },
+    {
+      "index": 10,
+      "name": "Sens",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 50
+    }
+  ]
+}
